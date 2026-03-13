@@ -1,0 +1,11 @@
+// Copyright (c) Microsoft Corporation
+// The Microsoft Corporation licenses this file to you under the MIT license.
+// See the LICENSE file in the project root for more information.
+
+#include "resource.base.h"
+
+STRINGTABLE
+BEGIN
+    IDS_MONITORARRANGER_NAME           "Monitor Arranger"
+    IDS_MONITORARRANGER_SETTINGS_DESC  "Rearrange your monitors with a visual drag-and-drop popup. Press Win+Alt+P to open."
+END
